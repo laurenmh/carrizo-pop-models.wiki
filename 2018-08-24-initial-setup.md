@@ -1,0 +1,8 @@
+Hordeum is the dominant invasive grass at Carrizo Plain, and its abundances depend greatly on rainfall (increases with rain) and giant Krat effects (likes burrows, doesn't like seed predation). We were interested in whether a joint effect of rainfall availability and burrows was necessary to maintain coexistence between Hordeum and the dominant forb Erodium. In 2017 Lauren and Josh started to model Hordeum/Erodium population dynamics in relation to rainfall, krat engineering and krat presence. Reviving it now! Brief history:
+
+-  We initially were excited to use seedbank data - we thought it would be interesting to track from one year's seedbank to the next (seeds in, seeds out). This approach is in the Competition_seedbank file. It was clear that Hordeum had higher pop growth in the wet treatment, especially on burrows without krat. But because some conditions (especially off-mound, dry) lead to Hordeum completely punking out, it was difficult to fit the models - there just weren't enough reps that didn't go to 0.
+
+-  We shifted from seedbank data to the cover data because there were fewer 0s. Models do converge and worth exploring this further, although Hordeum numbers are very low and limited in spread off the mounds.
+
+-  To further increase replication we then tried using the long-term data, and just using ambient precip as the precip treatment. This works okay, but would be good to extend in a couple of ways. First, we should update the record (only goes through 2014). Second, if we update the record that much, we'll have enough spread in rainfall that we should include it as a continuous covariate modifying lambda (rather than running a separate model for each year). 
+
